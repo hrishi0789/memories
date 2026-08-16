@@ -1,0 +1,25 @@
+<svg width="1100" height="820" viewBox="0 0 1100 820" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="u0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(550 410) rotate(90) scale(320 420)">
+      <stop stop-color="#74C6FF" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#74C6FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1100" height="820" fill="#050913"/>
+  <rect width="1100" height="820" fill="url(#u0)"/>
+  <g opacity="0.52" stroke="#9DE0FF" stroke-width="1.05" stroke-linecap="round">
+    <path d="M204 202C254 247 288 301 334 348C381 395 445 420 502 443C560 467 619 502 648 559"/>
+    <path d="M312 172C361 227 398 279 446 326C497 377 558 398 622 421C682 443 744 474 776 532"/>
+    <path d="M438 149C481 196 517 244 563 282C614 325 679 344 744 369C799 391 855 425 888 476"/>
+    <path d="M222 330C284 332 339 353 392 390C437 420 488 453 551 457"/>
+    <path d="M346 283C404 286 454 306 503 341C548 372 598 401 660 406"/>
+  </g>
+  <g fill="#D4F5FF" opacity="0.72">
+    <circle cx="334" cy="348" r="2.5"/>
+    <circle cx="502" cy="443" r="2.2"/>
+    <circle cx="622" cy="421" r="2.2"/>
+    <circle cx="744" cy="369" r="2.3"/>
+    <circle cx="551" cy="457" r="2"/>
+    <circle cx="660" cy="406" r="2"/>
+  </g>
+</svg>

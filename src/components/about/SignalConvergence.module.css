@@ -1,0 +1,118 @@
+.root {
+  position: relative;
+  width: min(100%, 540px);
+  pointer-events: auto;
+  border: 1px solid rgba(132, 185, 255, 0.18);
+  border-radius: 1rem;
+  background: radial-gradient(120% 120% at 70% 20%, rgba(36, 95, 148, 0.2) 0%, rgba(8, 13, 24, 0.38) 46%, rgba(7, 10, 18, 0.54) 100%);
+  padding: 0.85rem 0.95rem 0.75rem;
+  overflow: hidden;
+}
+
+.metaRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.7rem;
+}
+
+.metaTitle {
+  font-size: 0.66rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(170, 214, 255, 0.74);
+}
+
+.metaState {
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(233, 245, 255, 0.48);
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  display: block;
+}
+
+.backgroundRings circle {
+  fill: none;
+  stroke: rgba(130, 176, 255, 0.09);
+  stroke-width: 1;
+}
+
+.waves {
+  opacity: 0.8;
+}
+
+.wave,
+.waveGlow {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wave {
+  stroke-width: var(--signal-stroke, 1.55);
+  opacity: 0.92;
+}
+
+.waveGlow {
+  stroke-width: 2.8;
+  opacity: 0.26;
+}
+
+.coherentWave {
+  fill: none;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0;
+}
+
+.labels text {
+  fill: rgba(206, 230, 255, 0.56);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+}
+
+.convergedLabel text {
+  fill: rgba(145, 232, 255, 0.85);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  opacity: 0;
+}
+
+.pointerLayer {
+  opacity: 0;
+}
+
+.scanLine {
+  stroke: rgba(188, 231, 255, 0.24);
+  stroke-width: 1;
+  stroke-dasharray: 4 6;
+}
+
+.indicatorHalo {
+  fill: rgba(115, 219, 255, 0.2);
+  stroke: rgba(115, 219, 255, 0.34);
+  stroke-width: 1;
+}
+
+.indicatorDot {
+  fill: rgba(181, 244, 255, 0.96);
+}
+
+@media (max-width: 768px) {
+  .root {
+    width: 100%;
+  }
+
+  .svg {
+    max-height: 300px;
+  }
+}

@@ -1,0 +1,120 @@
+.root {
+  position: relative;
+  width: min(100%, 540px);
+  border: 1px solid rgba(126, 183, 255, 0.18);
+  border-radius: 1rem;
+  background: radial-gradient(120% 120% at 72% 24%, rgba(26, 86, 146, 0.24) 0%, rgba(10, 14, 24, 0.42) 42%, rgba(7, 11, 19, 0.62) 100%);
+  padding: 0.82rem 0.92rem 0.72rem;
+  overflow: hidden;
+  pointer-events: auto;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.1rem 0.8rem;
+  align-items: baseline;
+  margin-bottom: 0.72rem;
+}
+
+.title {
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(164, 218, 255, 0.8);
+}
+
+.value {
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: rgba(225, 243, 255, 0.92);
+}
+
+.sub {
+  grid-column: 1 / -1;
+  font-size: 0.58rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(235, 243, 255, 0.44);
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+  max-height: 336px;
+  display: block;
+}
+
+.grid line {
+  stroke: rgba(255, 255, 255, 0.07);
+  stroke-width: 1;
+}
+
+.particles {
+  opacity: 0.8;
+}
+
+.waveMain,
+.waveMainGlow,
+.waveSecondary,
+.waveSecondaryGlow {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.waveMain {
+  stroke: rgba(126, 227, 255, 0.92);
+  stroke-width: 2;
+}
+
+.waveMainGlow {
+  stroke: rgba(126, 227, 255, 0.5);
+  stroke-width: 3.2;
+}
+
+.waveSecondary {
+  stroke: rgba(255, 106, 130, 0.72);
+  stroke-width: 1.35;
+}
+
+.waveSecondaryGlow {
+  stroke: rgba(255, 106, 130, 0.28);
+  stroke-width: 2.5;
+}
+
+.pointerLayer {
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+.pointerVisible {
+  opacity: 1;
+}
+
+.scanLine {
+  stroke: rgba(195, 236, 255, 0.24);
+  stroke-width: 1;
+  stroke-dasharray: 4 6;
+}
+
+.dotHalo {
+  fill: rgba(98, 206, 255, 0.18);
+  stroke: rgba(98, 206, 255, 0.42);
+  stroke-width: 1;
+}
+
+.dot {
+  fill: rgba(224, 249, 255, 0.95);
+}
+
+@media (max-width: 768px) {
+  .root {
+    width: 100%;
+  }
+
+  .svg {
+    max-height: 300px;
+  }
+}

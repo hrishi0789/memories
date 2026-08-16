@@ -1,0 +1,186 @@
+.section {
+  position: relative;
+  z-index: 10;
+  pointer-events: none;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6vw;
+  text-align: center;
+}
+
+.inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* frosted backdrop so text is readable regardless of particle position */
+  background: rgba(8, 10, 18, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 2rem;
+  padding: 4rem 5rem;
+  max-width: 680px;
+}
+
+.circle {
+  position: absolute;
+  width: 60vmin;
+  height: 60vmin;
+  border-radius: 50%;
+  border: 1px solid rgba(37,99,255,0.18);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: rotateSlow 20s linear infinite;
+}
+
+.circle::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(37,99,255,0.08);
+}
+
+@keyframes rotateSlow {
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.eyebrow {
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  color: rgba(255,255,255,0.25);
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.brand {
+  font-size: clamp(1.5rem, 4.2vw, 5.1rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  line-height: 1.08;
+  margin-bottom: 1.45rem;
+  position: relative;
+}
+
+.subline {
+  font-size: clamp(0.86rem, 1.3vw, 0.96rem);
+  font-weight: 300;
+  line-height: 1.72;
+  color: rgba(255,255,255,0.65);
+  max-width: 400px;
+  margin-bottom: 2.6rem;
+  position: relative;
+}
+
+.actions {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  pointer-events: all;
+  position: relative;
+}
+
+.primaryBtn {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: #000000;
+  background: #ffffff;
+  padding: 0.85rem 2.2rem;
+  border-radius: 999px;
+  cursor: none;
+  transition: background 0.2s, color 0.2s, transform 0.2s var(--ease-out-expo);
+  border: none;
+}
+
+.primaryBtn:hover {
+  background: #2563ff;
+  color: #ffffff;
+  transform: scale(1.04);
+}
+
+.secondaryBtn {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: rgba(255,255,255,0.5);
+  cursor: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: color 0.2s;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.secondaryBtn::after {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+  transition: width 0.3s var(--ease-out-expo);
+}
+
+.secondaryBtn:hover {
+  color: rgba(255,255,255,0.85);
+}
+
+.secondaryBtn:hover::after {
+  width: 40px;
+}
+
+.coords {
+  position: absolute;
+  bottom: 3rem;
+  left: 6vw;
+  font-size: 0.58rem;
+  letter-spacing: 0.18em;
+  color: rgba(255,255,255,0.15);
+  font-family: 'Courier New', monospace;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 0 5vw;
+  }
+
+  .inner {
+    width: min(100%, 480px);
+    padding: 3rem 1.5rem 2.4rem;
+    border-radius: 1.4rem;
+  }
+
+  .brand {
+    font-size: clamp(2.1rem, 9vw, 3.1rem);
+  }
+
+  .subline {
+    font-size: 0.82rem;
+    margin-bottom: 2rem;
+  }
+
+  .actions {
+    gap: 1rem;
+  }
+
+  .primaryBtn {
+    padding: 0.8rem 1.5rem;
+    letter-spacing: 0.12em;
+  }
+
+  .coords {
+    left: 5vw;
+    right: 5vw;
+    bottom: 2rem;
+    letter-spacing: 0.1em;
+    font-size: 0.48rem;
+  }
+}

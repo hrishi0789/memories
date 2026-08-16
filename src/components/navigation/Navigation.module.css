@@ -1,0 +1,119 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  color: var(--nav-color, #000000);
+  background: var(--nav-bg, rgba(255,255,255,0.7));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line-color, rgba(0,0,0,0.08));
+  transition: color 0.4s, background 0.4s, border-color 0.4s;
+}
+
+.inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: 60px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brandCircle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid currentColor;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.brandCircle::after {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.6;
+}
+
+.brandName {
+  letter-spacing: 0.2em;
+}
+
+.links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+  align-items: center;
+}
+
+.link {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.link:hover {
+  opacity: 1;
+}
+
+.navCta {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: inherit;
+  text-decoration: none;
+  border: 1px solid currentColor;
+  padding: 0.4rem 1.1rem;
+  border-radius: 999px;
+  opacity: 0.8;
+  transition: opacity 0.2s, background 0.2s, color 0.2s;
+}
+
+.navCta:hover {
+  opacity: 1;
+  background: currentColor;
+  color: var(--nav-bg, rgba(255,255,255,0.7));
+}
+
+@media (max-width: 768px) {
+  .nav {
+    border-bottom-color: rgba(0,0,0,0.08);
+  }
+
+  .links {
+    display: none;
+  }
+
+  .inner {
+    height: 54px;
+    padding: 0 1.1rem;
+  }
+
+  .brand {
+    letter-spacing: 0.12em;
+  }
+
+  .brandName {
+    letter-spacing: 0.14em;
+  }
+}
